@@ -37,7 +37,25 @@ let c = num[2]
 ## ES6
 let [a,b,c]= num
 
+//a만 필요한경우 b,c는 필요없어
 let [a,...rest] =num
 console.log(a) => 1
 console.log(rest) => 2,3  (a를 뺀 나머지)
+//객체의 경우
+let student={
+     name: "hi",
+     age:18,
+     cute : true,
+     }
 
+let {name,...rest(주고싶은 이름 주면 됌} = student
+
+=>name은 변수로 빠지고 나머지는 객체로 남아있음
+
+-----------------------------------------------------------------
+let a =[1,2]
+let b =[3,4]
+let c =[5,6]
+
+let result =[...a,...b,...c]
+console.log(result)
